@@ -1,6 +1,109 @@
-git clone https://github.com/username/username.github.io
-cd username.github.io
-echo "Hello World" > index.html
-git add --all
-git commit -m "Первый коммит"
-git push -u origin main
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои любимые штуки</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: white;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .subtitle {
+            text-align: center;
+            opacity: 0.9;
+            margin-bottom: 40px;
+        }
+        
+        .favorites {
+            display: grid;
+            gap: 20px;
+        }
+        
+        .favorite-item {
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 15px;
+            border-left: 5px solid #ffd700;
+            transition: transform 0.3s;
+        }
+        
+        .favorite-item:hover {
+            transform: translateX(10px);
+            background: rgba(255,255,255,0.25);
+        }
+        
+        .favorite-item h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.5em;
+            color: #ffd700;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            opacity: 0.8;
+            font-size: 0.9em;
+        }
+        
+        .emoji {
+            font-size: 1.5em;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>✨ Мои любимые штуки ✨</h1>
+        <div class="subtitle">Что меня радует прямо сейчас</div>
+        
+        <div class="favorites">
+            <div class="favorite-item">
+                <h3><span class="emoji">🎬</span> Кино</h3>
+                <p>Интерстеллар, Начало, Матрица - люблю фильмы, которые взрывают мозг!</p>
+            </div>
+            
+            <div class="favorite-item">
+                <h3><span class="emoji">🍕</span> Еда</h3>
+                <p>Пицца с ананасами (да, я такое люблю!) и острая лапша</p>
+            </div>
+            
+            <div class="favorite-item">
+                <h3><span class="emoji">🎮</span> Игры</h3>
+                <p>Задрочу в Minecraft и иногда в CS:GO по выходным</p>
+            </div>
+            
+            <div class="favorite-item">
+                <h3><span class="emoji">🎵</span> Музыка</h3>
+                <p>Русский рэп, LoFi для учебы и старый добрый рок</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            Сделано с ❤️ для GitHub Pages • 2024
+        </div>
+    </div>
+</body>
+</html>
